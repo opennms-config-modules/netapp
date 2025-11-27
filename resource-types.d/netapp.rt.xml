@@ -1,0 +1,7 @@
+<resource-types>
+    <resourceType name="naDfIndex" label="Disk Space (Network Appliance MIB)"
+                  resourceLabel="${naDfFileSys} (index ${index})">
+        <persistenceSelectorStrategy class="org.opennms.netmgt.collection.support.PersistAllSelectorStrategy"/>
+        <storageStrategy class="org.opennms.netmgt.collection.support.IndexStorageStrategy"/>
+    </resourceType>
+</resource-types>
